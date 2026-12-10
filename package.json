@@ -1,0 +1,9 @@
+{
+  "name": "practica4-del-rojo-al-verde",
+  "version": "1.0.0",
+  "description": "Ejemplo sencillo para practicar GitHub Actions y pruebas Node.js",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  }
+}
